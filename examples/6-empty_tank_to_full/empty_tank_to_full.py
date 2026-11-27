@@ -52,7 +52,7 @@ def main():
 
     results.save_pdf()
     cwd = Path.cwd()
-    folder = cwd / "examples/1-tank_drainage_to_atmosphere/report.csv"
+    folder = cwd / "examples/6-empty_tank_to_full/report.csv"
     results.generate_report(folder)
 
 if __name__ == "__main__":

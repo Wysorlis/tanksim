@@ -2,9 +2,7 @@
 from pathlib import Path
 
 from tanksim.tank import Geometry, Tank, Port
-from tanksim.models.orifice import Orifice
 from tanksim.devices import Source 
-from tanksim.link.link import Link
 from tanksim.postprocessing import ReadResults
 from tanksim.physics import TankPhysicalProperty, SourcePhysicalProperty
 from tanksim.simulation import Simulation
@@ -58,7 +56,7 @@ def main():
 
     results.save_pdf()
     cwd = Path.cwd()
-    folder = cwd / "examples/1-tank_drainage_to_atmosphere/report.csv"
+    folder = cwd / "examples/7-empty_tank_to_full_with_source/report.csv"
     results.generate_report(folder)
 
 if __name__ == "__main__":

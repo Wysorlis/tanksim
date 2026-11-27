@@ -61,6 +61,7 @@ class Simulation:
         # 3. Construire les débits corrigés.
         net_massflows = self._compute_net_massflows()
         for device in self.devices:
+            device.update(self.dt)
             net_massflows[device.tank] += device.massflow
 
         # 4. Mettre à jour les tanks.
