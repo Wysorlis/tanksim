@@ -1,4 +1,4 @@
 from .source import Device, Source
-from .trap import Trap
+from .threshold_drain import ThresholdDrain
 
-__all__ = ["Device", "Source", "Trap"]
+__all__ = ["Device", "Source", "ThresholdDrain"]

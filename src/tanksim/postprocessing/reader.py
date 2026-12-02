@@ -8,7 +8,7 @@ from difflib import get_close_matches
 from tanksim.physics import PhysicalProperty, TankPhysicalProperty, LinkPhysicalProperty, PROPERTY_SPECS
 from tanksim.tank import Tank
 from tanksim.link import Link
-from tanksim.devices import Source, Trap
+from tanksim.devices import Source, ThresholdDrain
 from tanksim.postprocessing.time_evolution import TimeEvolution
 from tanksim.exceptions import KeyRequestError
 
@@ -134,6 +134,6 @@ ELEMENT_TO_READER = {
     Tank: TankReader,
     Link: LinkReader,
     Source: SourceReader,
-    Trap: SourceReader,
+    ThresholdDrain: SourceReader,
 }
 

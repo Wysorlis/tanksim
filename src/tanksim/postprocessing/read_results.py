@@ -32,7 +32,7 @@ StrToClass = {
     "Tank": Tank,
     "Link": Link,
     "Source": Source,
-    "Trap": Source,
+    "ThresholdDrain": Source,
 }
 
 def _get_element_reader(file: h5py.File, element: str | Element) -> Reader:

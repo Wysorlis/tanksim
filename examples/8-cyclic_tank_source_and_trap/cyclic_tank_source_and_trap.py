@@ -2,7 +2,7 @@
 from pathlib import Path
 
 from tanksim.tank import Geometry, Tank
-from tanksim.devices import Source, Trap
+from tanksim.devices import Source, ThresholdDrain
 from tanksim.postprocessing import ReadResults
 from tanksim.physics import TankPhysicalProperty, SourcePhysicalProperty
 from tanksim.simulation import Simulation
@@ -20,12 +20,12 @@ def main():
     )
     source.enable()
 
-    trap = Trap(
+    trap = ThresholdDrain(
         name="TRAP",
         tank=tank,
         drainage_time=10.0,
-        drainage_heigth=0.0,
-        trigger_heigth=0.8,
+        drainage_height=0.0,
+        trigger_height=0.8,
     )
     trap.enable()
 
